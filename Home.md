@@ -1,0 +1,11 @@
+Welcome to the mai wiki!
+
+api
+
+chat command language
+
+UI
+
+object model
+
+
