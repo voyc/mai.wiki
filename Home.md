@@ -1,4 +1,4 @@
-Welcome to the mai wiki!
+# Welcome to the mai wiki!
 
 api
 
@@ -6,6 +6,5 @@ chat command language
 
 UI
 
-object model
-
+[[object model]]
 
