@@ -4,7 +4,7 @@ every class is a global singleton
 
 Specialists
 * voyc.sam
-* voyc.lee - controlled by sam
+* voyc.lee - public methods drill() and respond() called by Sam
 * voyc.noam - public methods parse...() used by sam, editor, story
 * voyc.sengen - sentence generator, used within noam
 * voyc.numgen - number generator, used within noam
@@ -22,7 +22,6 @@ View
 * voyc.storyview - drives storyview, list, insert, view
 * voyc.editor - drives editor page
 * voyc.chat - drives the chat window on the home page, used by sam and lee
-* voyc.speech
 * voyc.keyboard2
 
 Controller
@@ -33,6 +32,7 @@ Controller
 Utilities
 * voyc.observer - called by sam, view, story, vocab, dictionary
 * voyc.comm - called by the four "model classes"
+* voyc.speech - public method speak() called by Sam and Editor
 
 User Management
 * voyc.user
