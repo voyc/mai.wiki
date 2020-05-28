@@ -39,39 +39,3 @@ User Management
 * voyc.account
 * voyc.accountview
 
-Instantiation
-
-Mai instantiates Chat
-Mai instantiates Sam and passes Chat to Sam
-Sam instantiates Lee and passes Chat to Lee
-
-Instantiated by Mai
-       // instantiate object model
-        voyc.comm = new voyc.Comm(url, 'mcomm', 2, true);
-        voyc.observer = new voyc.Observer();
-        voyc.view = new voyc.View();
-        voyc.alphabet = new voyc.Alphabet();
-        new voyc.User();
-        new voyc.Account();
-        new voyc.AccountView();
-        this.chat = new voyc.Chat();
-        this.chat.setup(document.getElementById('chatcontainer'));
-        this.sam = new voyc.Sam(this.chat);
-
-        // set drawPage method as the callback in BrowserHistory object
-        voyc.browserhistory = new voyc.BrowserHistory('name', function(pageid) {
-  
-Instantiated by Sam
-        this.chat = chat;
-        voyc.vocab = new voyc.Vocab();
-        voyc.dictionary = new voyc.Dictionary();
-        voyc.sengen = new voyc.SenGen(voyc.vocab);
-        this.lee = new voyc.Lee(this.chat);
-        this.speech = new voyc.Speech();
-
-        // these two should be instantiated in mai, sam should be reserved to home page
-        // noam also
-        voyc.editor = new voyc.Editor(voyc.$('editor'));
-        voyc.storyview = new voyc.StoryView(voyc.$('storyview'));
-        voyc.story = new voyc.Story();
-
