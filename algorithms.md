@@ -10,3 +10,5 @@
 
 [[calculate level for word and story]]
 
+[[sengen]]
+
