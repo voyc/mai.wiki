@@ -21,8 +21,19 @@ The levels of words and stories are re-calculated on the server once each day.
 
 3. Loop thru the mean table saving lowest and highest use-count.
 
-4.  Loop thru the mean table again.  For each entry:
+4. Loop thru the mean table again.  For each entry:
 * calculate and set the level for the mean, by interpolating an index from 1 to 100 as follows:
   * level = 100 - (use-count * (high-low)/high)
 * Update mean table record setting count and level if changed.
 
+## Calculate level of all stories
+
+1. Read all stories.  For each:
+* open the consolidated words field into an array
+* get the level of each word from the dictionary
+* save total-use-count
+* save total-level as level*use-count
+
+2. Calculate average-level.
+* average-level = total-level / total-use-count
+* update the story record, setting level
