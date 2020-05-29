@@ -62,3 +62,19 @@ The level of a student is the average level of all the mastered words in his voc
 2. Calculate average-level.
 * average-level = total-level / total-use-count
 * update the story record, setting level
+
+
+For each story
+Num words
+Num uniques
+Avg level
+
+For each story per student
+Num mastered
+Num new words
+Num working
+% new / uniques
+
+Calc avg level for each user
+
+New table, story-user
