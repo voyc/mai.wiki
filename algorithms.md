@@ -8,7 +8,7 @@
 
 [[parse syllable]]
 
-[[calculate level for word and story]]
+[[leveling]]
 
 [[sengen]]
 
