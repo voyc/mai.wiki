@@ -1,10 +1,10 @@
 # Welcome to the mai wiki!
 
-api
+[[goals]]
 
-chat command language
+[[svc-api]]
 
-UI
+[[chat command language]]
 
 [[object model]]
 
