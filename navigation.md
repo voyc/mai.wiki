@@ -3,7 +3,8 @@ http://mai.voyc.com/?name=storyview-25
 * ?page=home (alias for chat)
 * ?page=chat
 * ?page=about
-* ?page=story&sid=25&view=th&tview=n
+* ?page=profile
+* ?page=story&view=one&sid=25&view=th&tview=n & mode=edit,replace,view,insert
 * ?page=story&search=all
 * ?page=story&search=th,en,tag
 * ?page=story&view=list&search=all
