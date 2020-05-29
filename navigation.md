@@ -1,20 +1,19 @@
 http://mai.voyc.com/?name=storyview-25
 
-?page=home (alias for chat)
-?page=chat
-?page=about
-?page=story&sid=25&view=th&tview=n
-?page=story&search=all
-?page=story&search=th,en,tag
-?page=story&view=list&search=all
-?page=story&view=list&search=ว่า
-?page=story&view=list&search=speak
-?page=dictionary&view=popup&did=145
-?page=dictionary&view=edit&did=145
-?page=dictionary&view=list&search=ว่า
-?page=dictionary&view=list&search=speak
-?page=keyboard&view=learn&hilite=123,978,5702,0284,
-?page=keyboard&view=type
-?page=chat&state=drill (stacks saved in local storage?)
-?page=chat&state=ready  (NO.  no point in nav back through chat states)
-
+* ?page=home (alias for chat)
+* ?page=chat
+* ?page=about
+* ?page=story&sid=25&view=th&tview=n
+* ?page=story&search=all
+* ?page=story&search=th,en,tag
+* ?page=story&view=list&search=all
+* ?page=story&view=list&search=ว่า
+* ?page=story&view=list&search=speak
+* ?page=dictionary&view=popup&did=145
+* ?page=dictionary&view=edit&did=145
+* ?page=dictionary&view=list&search=ว่า
+* ?page=dictionary&view=list&search=speak
+* ?page=keyboard&view=learn&hilite=123,978,5702,0284,
+* ?page=keyboard&view=type
+* ?page=chat&state=drill (stacks saved in local storage)
+* ?page=chat&state=ready  (NO.  no point in nav back through chat states)
