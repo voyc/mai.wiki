@@ -1,5 +1,7 @@
 http://mai.voyc.com/?name=storyview-25
 
+Push pop replace state in browser history
+
 * ?page=home (alias for chat)
 * ?page=chat
 * ?page=about
