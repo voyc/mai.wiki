@@ -15,3 +15,5 @@ UI
 [[algorithms]]
 
 [[marketing]]
+
+[[automated test suite]]
