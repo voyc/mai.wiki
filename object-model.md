@@ -1,6 +1,7 @@
 # object model
 
 every class is a global singleton<br/>
+all objects instantiated in voyc.mai.setup()<br/>
 voyc.sam = new voyc.Sam();  // instantiation, lower-case object, proper-case class<br/>
 (new voyc.Sam).method();  // same as voyc.sam.method().  this is used for subcomponents
 
