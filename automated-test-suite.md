@@ -2,6 +2,7 @@ a separate file, testsuite.js, loaded dynamically by Sam.
 
 Sam::cmdTestParse(),
 * loads code dynamically read db, test parse, compare the results, format the output
+* pulled from Noam
 
 ## Test Noam::parseSyllable()
 
