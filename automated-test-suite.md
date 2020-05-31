@@ -1,17 +1,28 @@
+## Test Noam::parseSyllable()
 
-one test word for each of 28 rules. rules fall into three categories: endings, tones, consonant clusters
+dict g=o, syllables
+* one test word for each of 28 rules. rules fall into three categories: endings, tones, consonant clusters
+* one test word for each leading consonant
+* one test word for each vowel pattern
+* one test word for each final consonant
+* one test word for each tonemark
+* one test word for each class/tonemark/vowel-length combination
+* all words with rule "excp"
 
-one test word for each leading consonant
+dict g=m, multi-syllable words
 
-one test word for each vowel pattern
+dict tlm=m, 
+* all words with manual translit
 
-one test word for each final consonant
+dict cpm=m.
+* all words with manual parse 
 
-one test word for each tonemark
+## Test Noam::parseString()
+* strings with punctuation
+* strings with speakers
+* strings with spaces
 
-one test word for each class/tonemark/vowel-length combination
-
-the test word is added to the : alphabet, vowelPatterns, rules, etc.
-no, because we need to also include the correct answer
-so, separate table
+## Test Noam::parseStory()
+* create a special test story that tests all strings and all words
+* no good, too difficult to isolate the errors for diagnosis
 
