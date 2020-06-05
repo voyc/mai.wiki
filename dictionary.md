@@ -33,7 +33,7 @@ One meaning can have multiple pos.
 * when we train an AI to do parsing, these records become the training set
 
 ### search special
-in addition to search exact or partial, 
+in addition to search exact and search partial:
 * find words which have some known glyphs (replacing Noam::collect())
 * find words which have only known glyphs
 * pf = true/false
@@ -51,11 +51,9 @@ options
 
 implement via sql or dictionary iterate
 
-
 ## ToDo
 * rewrite translate()
 * rewrite translit()
 * rewrite iterate()
 * repurpose tlm/cpm to pm/pf (see above)
-* implement search special
-
+* implement search special (see above)
