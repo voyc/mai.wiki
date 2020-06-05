@@ -21,12 +21,6 @@ pos Part of Speech, included in mean table
 
 One meaning can have multiple pos.
 
-## ToDo
-* rewrite translate()
-* rewrite translit()
-* rewrite iterate()
-* repurpose tlm and cpm (see below)
-
 ### pm parse manual
 * cp, ru, tl have been manually edited by the user, because the parser failed
 * click the pm checkbox in the editor to open these fields to editing
@@ -37,3 +31,31 @@ One meaning can have multiple pos.
 * cp, ru, tl cannot be changed by a user
 * the testsuite is built dynamically selecting these records from the dict
 * when we train an AI to do parsing, these records become the training set
+
+### search special
+in addition to search exact or partial, 
+* find words which have some known glyphs (replacing Noam::collect())
+* find words which have only known glyphs
+* pf = true/false
+* pm = true/false
+* lc = ก
+* lc.length > 1
+* lc includes ก
+* ditto fc, tm, t
+* includes rule
+* type = m/o/s
+
+options
+* include only known words
+* include only new words
+
+implement via sql or dictionary iterate
+
+
+## ToDo
+* rewrite translate()
+* rewrite translit()
+* rewrite iterate()
+* repurpose tlm/cpm to pm/pf (see above)
+* implement search special
+
