@@ -21,3 +21,19 @@ pos Part of Speech, included in mean table
 
 One meaning can have multiple pos.
 
+## ToDo
+* rewrite translate()
+* rewrite translit()
+* rewrite iterate()
+* repurpose tlm and cpm (see below)
+
+### pm parse manual
+* cp, ru, tl have been manually edited by the user, because the parser failed
+* click the pm checkbox in the editor to open these fields to editing
+* replaces and combines tlm and cpm
+
+### pf parse fixed (y/n)
+* the record cannot be parsed
+* cp, ru, tl cannot be changed by a user
+* the testsuite is built dynamically selecting these records from the dict
+* when we train an AI to do parsing, these records become the training set
