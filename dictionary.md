@@ -25,12 +25,14 @@ One meaning can have multiple pos.
 * cp, ru, tl have been manually edited by the user, because the parser failed
 * click the pm checkbox in the editor to open these fields to editing
 * replaces and combines tlm and cpm
+* Note: pm = true indicates the parser failed. this field must be updated when the parser succeeds
 
 ### pf parse fixed (y/n)
-* the record cannot be parsed
+* the record cannot be re-parsed
 * cp, ru, tl cannot be changed by a user
 * the testsuite is built dynamically selecting these records from the dict
 * when we train an AI to do parsing, these records become the training set
+* Note: when pf = true, pm may be true or false
 
 ### search special
 in addition to search exact and search partial:
