@@ -84,7 +84,10 @@ input: corpus, include punctuation
 Markov Chains, the current word predicts the next word
 LSTM, the current string of words predicts the next word
 
-## history sri raj
+## Siraj, NLP 
+https://www.youtube.com/watch?v=bDxFvr1gpSU
+
+History
 
 Feed forward networks
 
@@ -107,7 +110,7 @@ Can match a pronoun to its noun antecedent.
 Transformer
 Encoder
 
-## Jesse Moore
+## Jesse Moore, Using BERT to Accelerate NLP
 https://m.youtube.com/watch?v=4Z_TzZJ-v3o
 
 * BERT Google, Bi-directional encoder representation from transformers
