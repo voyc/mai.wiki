@@ -1,0 +1,119 @@
+# NLP
+
+## Alice Zhao
+Data Science Instructor at Metis, Chicago, Illinois<br/>
+MS Northwestern University, Evanston, Ill
+
+two hour tutorial
+https://www.youtube.com/watch?v=xvqsFTUsOmc
+
+three products
+* sentiment analysis
+* topic modeling
+* text generation
+
+python package for Web Scraping
+* Requests, make HTTP requests
+* Beautiful Soup, parse HTML documents
+* Pickle, serialize python objects for later use
+* Pandas, data analysis, DataFrame = table
+
+Text data formats
+1. corpus, prep as Pandas DataFrame, two-column table: author, transcript
+1. Document-term matrix
+
+procedure
+* clean: remove punctuation, lowercase, remove numbers
+* tokenize: words
+* remove stop words (articles)
+* matricize: columns=words, rows=documents, cells=word counts
+
+two output formats: 
+* corpus, original text
+* document-term matrix
+
+sentiment analysis 1:08:56
+input: corpus
+nltk: natural language toolkit
+python libraries: TextBlob, built on top of nltk
+
+sentiment
+from textblob import TextBlob
+TextBlob("I love Naiyana").sentiment
+output: Sentiment(polarity=0.5, subjectivity=0.6)
+polarity: -1 to +1
+subjectivity: 0 to +1, higher score means opinionated
+TextBlob uses a sentiment lexicon labeled by Tom De Smedt
+
+word-net, compiled at Princeton, columns for each word: 
+word form: great
+wordnet id: a-01123879
+POS: JJ
+Sense: very good
+Polarity: 0.8
+Subjectivity: 1.0
+
+example: movie review database
+
+topic modeling 1:22:52
+input: document-term matrix
+python libraries:
+nltk, for pos tagging
+gensim, built by Radim Rehurek specifically for topic modeling
+
+Latent Dirichlet Allocation (DLA)
+latent = hidden
+Dirichlet = a type of probability distribution
+
+goal: learn the topic mix in each document, and the word mix in each topic
+input: document-term matrix, number of topics, number of iterations
+output: the top words in each topic
+
+other techniques, also available in gensim:
+Latent Semantic Indexing (LSI)
+Non-Negative Matrix Factorization (NMF)
+
+id2word = dict((v,k) for k, v in cv.vocabulary_.items())
+
+Part of speech tag set
+https://www.ling.upenn.edu/courses/Fall_2003/ling001/penn_treebank_pos.html
+
+text generation 1:44:50
+input: corpus, include punctuation
+
+Markov Chains, the current word predicts the next word
+LSTM, the current string of words predicts the next word
+
+## history sri raj
+
+Feed forward networks
+
+, a vanilla neural network like a multilayer perceptron with fully connected layers. A feed forward network treats all input features as unique and independent of one another, discrete.
+
+Convolutional networks
+
+An image processing adjacent pixels are related, and similar patterns repeated in the image are related. Proximity matters.
+
+Recurrent networks
+
+Process a string of words. Predict the end of the sentence given the beginning of the sentence.
+
+LSTM networks, A variant of RNN.
+
+Attention networks
+
+Can match a pronoun to its noun antecedent.
+
+Transformer
+Encoder
+
+## nltk 
+
+text
+concordance
+common_contexts
+dispersion_plot
+generate
+set
+len
+sorted
