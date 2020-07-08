@@ -107,6 +107,26 @@ Can match a pronoun to its noun antecedent.
 Transformer
 Encoder
 
+## 
+https://m.youtube.com/watch?v=4Z_TzZJ-v3o
+BERT Google
+GPT2 openAI
+
+Any time you're trying to do something with text.  Classify it.
+Make use of it
+Translate
+Sentence completion
+Auto complete
+Story telling
+
+BERT Bi-directional encoder representation from transformers
+
+F1 Score. A number from zero to 1. 1 is better. A way to evaluate classification problems.
+
+Transformers have become the basic building block of most state-of-the-art architectures in NLP, replacing gated recurrent neural network models such as the long short-term memory (LSTM)
+
+Both BERT and GPT-2 are based on transformers.
+
 ## nltk 
 
 text
