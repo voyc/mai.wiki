@@ -133,6 +133,8 @@ Both BERT and GPT-2 are based on transformers.
 
 ## nltk, natural language toolkit, python library
 
+corpus, corpora
+
 text
 concordance
 common_contexts
