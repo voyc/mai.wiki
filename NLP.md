@@ -219,7 +219,10 @@ Thai Corpus - use to calculate level
 Thai wordnet, 
   English wordnet: Princeton
 
+## Thai National Corpus (TNC)
 
+PDF research paper from Chulakorn U.
+https://www.researchgate.net/publication/271429101_Thai_National_Corpus
 
 
 
