@@ -231,3 +231,5 @@ http://www.arts.chula.ac.th/ling/tnc/works/
 Khun Wannaphong, Khon Kaen U.2017-2020
 http://thainlp.wannaphong.com/
 
+Dictionary
+https://lexitron.nectec.or.th/2009_1/
