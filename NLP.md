@@ -220,15 +220,12 @@ Thai wordnet,
   English wordnet: Princeton
 
 ## Thai National Corpus (TNC)
-
-Aroonmanakun, Wirote & Tansiri, Kachen & Nittayanuparp, Pairit. (2009). Thai National Corpus. 153-158. 10.3115/1690299.1690321. 
-https://www.researchgate.net/publication/271429101_Thai_National_Corpus
-
-U. website all paasaa Thai
+Chulalongkorn U. Bangkok
 http://www.arts.chula.ac.th/ling/tnc/works/
 
-https://www.arts.chula.ac.th/~sandbox/
-
+Research paper about TNC: 
+Aroonmanakun, Wirote & Tansiri, Kachen & Nittayanuparp, Pairit. (2009). Thai National Corpus. 153-158. 10.3115/1690299.1690321. 
+https://www.researchgate.net/publication/271429101_Thai_National_Corpus
 
 ## Resources
 Khun Wannaphong, Khon Kaen U.2017-2020
