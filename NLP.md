@@ -143,3 +143,83 @@ generate
 set
 len
 sorted
+
+## notes
+Sam, coach, conversation, info capture, python server, SQL, Ajax
+
+Python 
+   Read config.ini
+   psycopg2
+   Calc level (to be used in rapgen)
+   Load grammar table. Not just grammar but infonetgrab
+   Interrogation
+
+
+
+Recognize Thai handwriting
+This could be an academic project that would result in a dictionary and corpus. Which academic institutions are working on NLP for Thai?
+
+Teach vocabulary, grammar, many subject domains simultaneously with principles of repitition, reinforcement, building gradually on previously mastered material.
+
+Let the teacher learn even while teaching.
+Let the teacher teach like a parent: continuously, while going about your day.
+
+Databit
+  Questions to illicit this databit
+  Answers valid values
+Network of databits
+  Which question to ask next?
+  
+
+
+
+Chat server
+
+Ajax server
+
+Webserver
+
+Ajax Chat client
+
+GitHub frug Ajax chat
+Uses Ruby socket server
+Client Uses js-flash bridge or fall-back to Ajax polling
+
+Polling every 1sec
+Degrade to 5sec after disuse
+
+Requires Ajax server
+
+A2hosting
+Run webserver
+Run python scripts from Ajax post
+Access postgresql from python post
+
+__-------------------__
+
+Gensen
+Gencon
+Thirst for knowledge about person
+Ask about friends
+Compare answers from multiple persons
+Database structure for personal data
+
+Dialog
+A. Gather info
+B. Drill student
+
+Empathy, know the other's vocabulary, use it, help him expand it
+
+__-------------------__
+เข้าร่วม. Join
+เข้าสู่ระบบ. Login
+
+Thai Corpus - use to calculate level
+
+Thai wordnet, 
+  English wordnet: Princeton
+
+
+
+
+
