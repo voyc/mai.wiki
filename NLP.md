@@ -233,3 +233,6 @@ http://thainlp.wannaphong.com/
 
 Dictionary
 https://lexitron.nectec.or.th/2009_1/
+
+Wordlist 
+https://www.expatden.com/thai/thai-frequency-lists-with-english-definitions/
