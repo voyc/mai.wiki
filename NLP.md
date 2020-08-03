@@ -224,5 +224,7 @@ Thai wordnet,
 Aroonmanakun, Wirote & Tansiri, Kachen & Nittayanuparp, Pairit. (2009). Thai National Corpus. 153-158. 10.3115/1690299.1690321. 
 https://www.researchgate.net/publication/271429101_Thai_National_Corpus
 
+U. website all paasaa Thai
+http://www.arts.chula.ac.th/ling/tnc/works/
 
 
