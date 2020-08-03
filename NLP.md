@@ -221,7 +221,7 @@ Thai wordnet,
 
 ## Thai National Corpus (TNC)
 
-PDF research paper from Chulakorn U.
+Aroonmanakun, Wirote & Tansiri, Kachen & Nittayanuparp, Pairit. (2009). Thai National Corpus. 153-158. 10.3115/1690299.1690321. 
 https://www.researchgate.net/publication/271429101_Thai_National_Corpus
 
 
