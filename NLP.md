@@ -227,6 +227,9 @@ https://www.researchgate.net/publication/271429101_Thai_National_Corpus
 U. website all paasaa Thai
 http://www.arts.chula.ac.th/ling/tnc/works/
 
+https://www.arts.chula.ac.th/~sandbox/
+
+
 ## Resources
 Khun Wannaphong, Khon Kaen U.2017-2020
 http://thainlp.wannaphong.com/
