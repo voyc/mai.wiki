@@ -228,7 +228,8 @@ Aroonmanakun, Wirote & Tansiri, Kachen & Nittayanuparp, Pairit. (2009). Thai Nat
 https://www.researchgate.net/publication/271429101_Thai_National_Corpus
 
 ## Resources
-Khun Wannaphong, Khon Kaen U.2017-2020
+Khun Wannaphong, Khon Kaen U., Using Thani, 
+ 2017-2020
 http://thainlp.wannaphong.com/
 
 Dictionary
