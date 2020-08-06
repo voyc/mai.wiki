@@ -25,3 +25,5 @@
 [[implementation plan]]
 
 [[NLP]]
+
+[[journal]]
