@@ -49,6 +49,11 @@ The level of a student is the average level of all the mastered words in his voc
 4. Loop thru the mean table again.  For each entry:
 * calculate and set the level for the mean, by interpolating an index from 1 to 100 as follows:
   * level = 100 - (use-count * (high-low)/high)
+  * max/min : 1/100
+  * freq/max-min = 100-level/100
+  * 100 * (freq/max-min) = 100-level
+  * level + (100 * (freq/max-min)) = 100
+  * level = 100 - (100 * (freq/max-min))
 * Update mean table record setting count and level if changed.
 
 ## Calculate level of all stories
