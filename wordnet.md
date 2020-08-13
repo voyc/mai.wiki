@@ -4,6 +4,8 @@ The full wordnet database has been downloaded to Judson ~/Downloads
 wn3.1.dict.tar.gz  16MB
 wn3.1.dict/dict/dbfiles/ 17MB
 
+Documentation
+https://wordnet.princeton.edu/documentation
 
 
 concordance - alphabetical list of principal words of a book
