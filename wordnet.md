@@ -5,6 +5,13 @@ index - alphabetical list of topics
 lemma - word that stands at the head of a definition in a dictionary.  In english, the lemma is the singular masculine infinitive
 lexeme - a unit of meaning, the lemma and its forms.  run, runs, running all one lexeme, the lemma is run.
 stem - the part that never changes.  produce, producer, producing, production; the stem is produc
+corpus
+lexicon
+
+example:
+lemma: produce
+lexeme: produce, producer, producing, production
+stem: produc
 
 
 sense_key  = lemma%lex_sense
