@@ -1,4 +1,4 @@
-# NLP
+see [[wordnet]]
 
 ## Alice Zhao
 Data Science Instructor at Metis, Chicago, Illinois<br/>
