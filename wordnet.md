@@ -1,5 +1,11 @@
 Princeton, no longer updated
 
+The full wordnet database has been downloaded to Judson ~/Downloads
+wn3.1.dict.tar.gz  16MB
+wn3.1.dict/dict/dbfiles/ 17MB
+
+
+
 concordance - alphabetical list of principal words of a book
 index - alphabetical list of topics
 lemma - word that stands at the head of a definition in a dictionary.  In english, the lemma is the singular masculine infinitive
