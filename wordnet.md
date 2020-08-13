@@ -1,0 +1,21 @@
+Princeton, no longer updated
+
+concordance - alphabetical list of principal words of a book
+index - alphabetical list of topics
+lemma - word that stands at the head of a definition in a dictionary.  In english, the lemma is the singular masculine infinitive
+lexeme - a unit of meaning, the lemma and its forms.  run, runs, running all one lexeme, the lemma is run.
+stem - the part that never changes.  produce, producer, producing, production; the stem is produc
+
+
+sense_key  = lemma%lex_sense
+
+where lex_sense = ss_type:lex_filenum:lex_id:head_word:head_id
+
+ss_type (synset_type):
+  1  NOUN 
+  2  VERB 
+  3  ADJECTIVE 
+  4  ADVERB 
+  5  ADJECTIVE SATELLITE
+
+
