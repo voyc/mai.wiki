@@ -39,38 +39,49 @@ The pointer_symbol s for nouns are:
 |;u|    Domain of synset - USAGE        |
 |-u|    Member of this domain - USAGE   |
 
-
 The pointer_symbol s for verbs are:
 
-!    Antonym 
-@    Hypernym 
- ~    Hyponym 
-*    Entailment 
->    Cause 
-^    Also see 
-$    Verb Group 
-+    Derivationally related form         
-;c    Domain of synset - TOPIC 
-;r    Domain of synset - REGION 
-;u    Domain of synset - USAGE 
+|pointer|relation|
+|:---|:---|
+|!  |  Antonym                     | 
+|@  |  Hypernym                    |
+| ~ |   Hyponym                    |
+|*  |  Entailment                  |
+|>  |  Cause                       |
+|^  |  Also see                    |
+|$  |  Verb Group                  |
+|+  |  Derivationally related form |        
+|;c |   Domain of synset - TOPIC   |
+|;r |   Domain of synset - REGION  |
+|;u |   Domain of synset - USAGE   |
+
 The pointer_symbol s for adjectives are:
 
-!    Antonym 
-&    Similar to 
-<    Participle of verb 
-\    Pertainym (pertains to noun) 
-=    Attribute 
-^    Also see 
-;c    Domain of synset - TOPIC 
-;r    Domain of synset - REGION 
-;u    Domain of synset - USAGE 
+|pointer|relation|
+|:---|:---|
+|! |   Antonym                      |
+|& |   Similar to                   |
+|< |   Participle of verb           |
+|\ |   Pertainym (pertains to noun) |
+|= |   Attribute                    |
+|^ |   Also see                     |
+|;c|    Domain of synset - TOPIC    |
+|;r|    Domain of synset - REGION   |
+|;u|    Domain of synset - USAGE    | 
+
 The pointer_symbol s for adverbs are:
 
-!    Antonym 
-\    Derived from adjective 
-;c    Domain of synset - TOPIC 
-;r    Domain of synset - REGION 
-;u    Domain of synset - USAGE 
+|pointer|relation|
+|:---|:---|
+|!  |  Antonym                    |
+|\  |  Derived from adjective     |
+|;c |   Domain of synset - TOPIC  |
+|;r |   Domain of synset - REGION |
+|;u |   Domain of synset - USAGE  |  
+
+
+
+
 Many pointer types are reflexive, meaning that if a synset contains a pointer to another synset, the other synset should contain a corresponding reflexive pointer. grind(link is external)(1WN)(link is external) automatically inserts missing reflexive pointers for the following pointer types:
 
 Pointer	Reflect
