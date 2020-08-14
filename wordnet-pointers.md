@@ -103,7 +103,7 @@ Each verb synset contains a list of generic sentence frames illustrating the typ
 
 |frame number|generic frame|
 |:---|:---|
-H|1    |Something ----s |
+|1    |Something ----s |
 |2    |Somebody ----s |
 |3    |It is ----ing |
 |4    |Something is ----ing PP |
