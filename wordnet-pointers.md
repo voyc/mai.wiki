@@ -14,69 +14,70 @@ All other relation types are semantic.
 
 Here is a complete list of relation pointers
 
-## Noun relation pointers
+## Relation Pointers
+### Noun relation pointers
 
-|pointer|relation|
-|:---|:---|
-|!|    Antonym |
-|@|    Hypernym |
-|@i |   Instance Hypernym |
-| ~|    Hyponym                         |
-|~i|    Instance Hyponym                |
-|#m|    Member holonym                  |
-|#s|    Substance holonym               |
-|#p|    Part holonym                    |
-|%m|    Member meronym                  |
-|%s|    Substance meronym               |
-|%p|    Part meronym                    |
-|= |   Attribute                        |
+|pointer|relation| |
+|:---|:---|:---:|
+|!|    Antonym | |
+|@|    Hypernym | |
+|@i |   Instance Hypernym | |
+| ~|    Hyponym                         | |
+|~i|    Instance Hyponym                | |
+|#m|    Member holonym                  | |
+|#s|    Substance holonym               | |
+|#p|    Part holonym                    | |
+|%m|    Member meronym                  | |
+|%s|    Substance meronym               | |
+|%p|    Part meronym                    | |
+|= |   Attribute                        | |
 |+ |   Derivationally related form      |  
-|;c|    Domain of synset - TOPIC        |
-|-c|    Member of this domain - TOPIC   |
-|;r|    Domain of synset - REGION       |
-|-r|    Member of this domain - REGION  |
-|;u|    Domain of synset - USAGE        |
-|-u|    Member of this domain - USAGE   |
+|;c|    Domain of synset - TOPIC        | |
+|-c|    Member of this domain - TOPIC   | |
+|;r|    Domain of synset - REGION       | |
+|-r|    Member of this domain - REGION  | |
+|;u|    Domain of synset - USAGE        | |
+|-u|    Member of this domain - USAGE   | |
 
 ## Verb relation pointers
 
-|pointer|relation|
-|:---|:---|
+|pointer|relation| |
+|:---|:---|:---:|
 |!  |  Antonym                     | 
-|@  |  Hypernym                    |
-| ~ |   Hyponym                    |
-|*  |  Entailment                  |
-|>  |  Cause                       |
-|^  |  Also see                    |
-|$  |  Verb Group                  |
+|@  |  Hypernym                    | |
+| ~ |   Hyponym                    | |
+|*  |  Entailment                  | |
+|>  |  Cause                       | |
+|^  |  Also see                    | |
+|$  |  Verb Group                  | |
 |+  |  Derivationally related form |        
-|;c |   Domain of synset - TOPIC   |
-|;r |   Domain of synset - REGION  |
-|;u |   Domain of synset - USAGE   |
+|;c |   Domain of synset - TOPIC   | |
+|;r |   Domain of synset - REGION  | |
+|;u |   Domain of synset - USAGE   | |
 
 ## Adjective relation pointers
 
-|pointer|relation|
-|:---|:---|
-|! |   Antonym                      |
-|& |   Similar to                   |
-|< |   Participle of verb           |
-|\ |   Pertainym (pertains to noun) |
-|= |   Attribute                    |
-|^ |   Also see                     |
-|;c|    Domain of synset - TOPIC    |
-|;r|    Domain of synset - REGION   |
+|pointer|relation| |
+|:---|:---|:---:|
+|! |   Antonym                      | |
+|& |   Similar to                   | |
+|< |   Participle of verb           | |
+|\ |   Pertainym (pertains to noun) | |
+|= |   Attribute                    | |
+|^ |   Also see                     | |
+|;c|    Domain of synset - TOPIC    | |
+|;r|    Domain of synset - REGION   | |
 |;u|    Domain of synset - USAGE    | 
 
 ## Adverb relation pointers
 
-|pointer|relation|
-|:---|:---|
-|!  |  Antonym                    |
-|\  |  Derived from adjective     |
-|;c |   Domain of synset - TOPIC  |
-|;r |   Domain of synset - REGION |
-|;u |   Domain of synset - USAGE  |  
+|pointer|relation| |
+|:---|:---|:---:|
+|!  |  Antonym                    | |
+|\  |  Derived from adjective     | |
+|;c |   Domain of synset - TOPIC  | |
+|;r |   Domain of synset - REGION | |
+|;u |   Domain of synset - USAGE  | | 
 
 
 
