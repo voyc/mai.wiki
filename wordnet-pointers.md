@@ -18,7 +18,7 @@ Here is a complete list of relation pointers
 The pointer_symbol s for nouns are:
 
 |pointer|relation|
-|--- |--- |
+|--- | ---|
 |!|    Antonym |
 |@|    Hypernym |
 |@i |   Instance Hypernym |
