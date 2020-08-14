@@ -21,6 +21,20 @@ lemma: produce
 lexeme: produce, producer, producing, production
 stem: produc
 
+synset - A synonym set; a set of words that are interchangeable.
+hypernym - superordinate
+hyponym - subordinate
+unique beginner - a sunset with no hypernym
+word - word
+collocation - word combination, eg. "fountain pen", "take in"
+
+pos - part of speech: noun, verb, adj, adv 
+
+Adjectives may be organized into clusters containing head synsets and satellite synsets. 
+
+Adverbs generally point to the adjectives from which they are derived.
+
+[[wordnet pointers]]
 
 sense_key  = lemma%lex_sense
 
