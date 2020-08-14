@@ -7,6 +7,8 @@ wn3.1.dict/dict/dbfiles/ 17MB
 Documentation
 https://wordnet.princeton.edu/documentation
 
+A topic map implementation
+https://www.visual-thesaurus.com/wordnet.php
 
 concordance - alphabetical list of principal words of a book
 index - alphabetical list of topics
