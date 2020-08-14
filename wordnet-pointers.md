@@ -14,8 +14,7 @@ All other relation types are semantic.
 
 Here is a complete list of relation pointers
 
-
-The pointer_symbol s for nouns are:
+## Noun relation pointers
 
 |pointer|relation|
 |:---|:---|
@@ -39,7 +38,7 @@ The pointer_symbol s for nouns are:
 |;u|    Domain of synset - USAGE        |
 |-u|    Member of this domain - USAGE   |
 
-The pointer_symbol s for verbs are:
+## Verb relation pointers
 
 |pointer|relation|
 |:---|:---|
@@ -55,7 +54,7 @@ The pointer_symbol s for verbs are:
 |;r |   Domain of synset - REGION  |
 |;u |   Domain of synset - USAGE   |
 
-The pointer_symbol s for adjectives are:
+## Adjective relation pointers
 
 |pointer|relation|
 |:---|:---|
@@ -69,7 +68,7 @@ The pointer_symbol s for adjectives are:
 |;r|    Domain of synset - REGION   |
 |;u|    Domain of synset - USAGE    | 
 
-The pointer_symbol s for adverbs are:
+## Adverb relation pointers
 
 |pointer|relation|
 |:---|:---|
