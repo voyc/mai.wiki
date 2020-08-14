@@ -17,11 +17,11 @@ Here is a complete list of relation pointers
 ## Relation Pointers
 ### Noun relation pointers
 
-|pointer|relation| |
+|pointer|relation|lexical|
 |:---|:---|:---:|
-|!|    Antonym | |
-|@|    Hypernym | |
-|@i |   Instance Hypernym | |
+|! |    Antonym                         |*|
+|@ |    Hypernym                        | |
+|@i|    Instance Hypernym               | |
 | ~|    Hyponym                         | |
 |~i|    Instance Hyponym                | |
 |#m|    Member holonym                  | |
@@ -31,7 +31,7 @@ Here is a complete list of relation pointers
 |%s|    Substance meronym               | |
 |%p|    Part meronym                    | |
 |= |   Attribute                        | |
-|+ |   Derivationally related form      |  
+|+ |   Derivationally related form      |*|
 |;c|    Domain of synset - TOPIC        | |
 |-c|    Member of this domain - TOPIC   | |
 |;r|    Domain of synset - REGION       | |
@@ -41,45 +41,43 @@ Here is a complete list of relation pointers
 
 ## Verb relation pointers
 
-|pointer|relation| |
+|pointer|relation|lexical|
 |:---|:---|:---:|
-|!  |  Antonym                     | 
+|!  |  Antonym                     |*|
 |@  |  Hypernym                    | |
 | ~ |   Hyponym                    | |
 |*  |  Entailment                  | |
 |>  |  Cause                       | |
-|^  |  Also see                    | |
+|^  |  Also see                    |*|
 |$  |  Verb Group                  | |
-|+  |  Derivationally related form |        
+|+  |  Derivationally related form |*|       
 |;c |   Domain of synset - TOPIC   | |
 |;r |   Domain of synset - REGION  | |
 |;u |   Domain of synset - USAGE   | |
 
 ## Adjective relation pointers
 
-|pointer|relation| |
+|pointer|relation|lexical|
 |:---|:---|:---:|
-|! |   Antonym                      | |
+|! |   Antonym                      |*|
 |& |   Similar to                   | |
-|< |   Participle of verb           | |
-|\ |   Pertainym (pertains to noun) | |
+|< |   Participle of verb           |*|
+|\ |   Pertainym (pertains to noun) |*|
 |= |   Attribute                    | |
-|^ |   Also see                     | |
+|^ |   Also see                     |*|
 |;c|    Domain of synset - TOPIC    | |
 |;r|    Domain of synset - REGION   | |
-|;u|    Domain of synset - USAGE    | 
+|;u|    Domain of synset - USAGE    | |
 
 ## Adverb relation pointers
 
-|pointer|relation| |
+|pointer|relation|lexical|
 |:---|:---|:---:|
-|!  |  Antonym                    | |
+|!  |  Antonym                    |*|
 |\  |  Derived from adjective     | |
 |;c |   Domain of synset - TOPIC  | |
 |;r |   Domain of synset - REGION | |
-|;u |   Domain of synset - USAGE  | | 
-
-
+|;u |   Domain of synset - USAGE  | |
 
 ## Reflexive Pointers
 Many pointer types are reflexive, meaning that if a synset contains a pointer to another synset, the other synset should contain a corresponding reflexive pointer. grind(link is external)(1WN)(link is external) automatically inserts missing reflexive pointers for the following pointer types:
