@@ -17,9 +17,12 @@ Here is a complete list of relation pointers
 
 The pointer_symbol s for nouns are:
 
-!    Antonym 
-@    Hypernym 
-@i    Instance Hypernym 
+|pointer|relation|
+|---|---|
+|!|    Antonym |
+|@|    Hypernym |
+|@i |   Instance Hypernym |
+
  ~    Hyponym 
  ~i    Instance Hyponym 
 #m    Member holonym 
