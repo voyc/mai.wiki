@@ -68,3 +68,5 @@ lex_filenum - a two-digit number corresponding to a lexicographer file.  The lex
 |43	|verb.weather	|verbs of raining, snowing, thawing, thundering|
 |44	|adj.ppl	|participial adjectives
 
+lex_id - a two-digit number indicating the number of the sense.  Default is 00 which is not shown.  If a word has multiple meanings, the first is 00, the second is 01, etc.
+
