@@ -19,7 +19,7 @@ ss_type - a one-digit code indicating the type of synset
 |4|ADVERB |
 |5|ADJECTIVE SATELLITE|
 
-lex_filenum - a two-digit number corresponding to a filename
+lex_filenum - a two-digit number corresponding to a lexicographer file.  The lexicographer files are the human-created inputs to the grind program which outputs a machine-readable file similar to a lexicographer file.
 |lex_filenum|filename	|Contents|
 |:---|:---|:---|
 |00	|adj.all	|all adjective clusters|
