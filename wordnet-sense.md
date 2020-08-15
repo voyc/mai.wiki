@@ -1,5 +1,7 @@
 https://wordnet.princeton.edu/documentation/senseidx5wn
 
+## Sense Key Encoding
+
 sense_key  = lemma%lex_sense
 
 where lex_sense = ss_type:lex_filenum:lex_id:head_word:head_id
