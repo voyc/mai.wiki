@@ -70,3 +70,6 @@ lex_filenum - a two-digit number corresponding to a lexicographer file.  The lex
 
 lex_id - a two-digit number indicating the number of the sense.  Default is 00 which is not shown.  If a word has multiple meanings, the first is 00, the second is 01, etc.
 
+head_word and head_id - used only when the ss_type is 5 for Adjective Satellite.
+
+adjective satellite - 
