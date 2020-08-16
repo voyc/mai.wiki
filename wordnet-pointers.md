@@ -100,6 +100,10 @@ Many pointer types are reflexive, meaning that if a synset contains a pointer to
 # Verb Frames
 Each verb synset contains a list of generic sentence frames illustrating the types of simple sentences in which the verbs in the synset can be used. For some verb senses, example sentences illustrating actual uses of the verb are provided. (See Verb Example Sentences in wndb(5WN) .) Whenever there is no example sentence, the generic sentence frames specified by the lexicographer are used. The generic sentence frames are entered in a synset as a comma-separated list of integer frame numbers. The following list is the text of the generic frames, preceded by their frame numbers:
 
+There are 35 verb frames, numbered 1 thru 35, listed in the file verb.Framestext.
+In the verb lexicography files, the frames relevant to a verb synset are listed by number after the synset and before the definition, in the form frames: 10 or frames: 8,9,35.
+
+
 |frame number|generic frame|
 |:---|:---|
 |1    |Something ----s |
