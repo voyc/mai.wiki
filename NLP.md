@@ -1,4 +1,6 @@
-see [[wordnet]]
+see wordnet<br/>
+a topic map maintained at princeton<br/>
+https://wordnet.princeton.edu/
 
 ## Alice Zhao
 Data Science Instructor at Metis, Chicago, Illinois<br/>
