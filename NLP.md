@@ -1,6 +1,7 @@
 see wordnet<br/>
 a topic map maintained at princeton<br/>
-https://wordnet.princeton.edu/
+https://wordnet.princeton.edu/<br/>
+(note. three pages on wordnet have been copied into the wordnet project and should be deleted from here.)
 
 ## Alice Zhao
 Data Science Instructor at Metis, Chicago, Illinois<br/>
